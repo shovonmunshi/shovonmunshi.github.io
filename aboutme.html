@@ -36,7 +36,19 @@
       background-position: center;
       background-repeat: no-repeat;
     }
-
+nav{position:fixed;top:40px;right:40px;text-align:center;z-index:1000;}
+nav ul{list-style:none;padding:0;margin:0;}
+nav ul li{display:inline-block;margin-right:20px;position:relative;}
+nav ul li:last-child{margin-right:0;}
+nav ul li a{color:#20bcd5;text-decoration:none;font-weight:bold;font-size:1.1em;cursor:pointer;transition:all .2s ease;}
+nav ul li a:hover{color:yellow;transform:scale(1.1);}
+.dropdown-menu{display:none;position:absolute;top:calc(100% + 8px);left:0;background-color:rgba(0,0,0,.7);min-width:180px;box-shadow:0 8px 16px rgba(0,0,0,.3);z-index:999;border-radius:6px;padding:5px 0;}
+.dropdown-menu li{display:block;margin:0;width:100%;}
+.dropdown-menu li a{display:block;padding:10px 15px;color:#fff;text-decoration:none;font-size:.95em;text-align:left;white-space:nowrap;}
+.dropdown-menu li a:hover{background-color:rgba(255,255,255,.1);color:yellow;}
+.dropdown.open>.dropdown-menu{display:block;}
+.home-icon{font-size:1.35em!important;}
+.home-icon:hover{color:yellow!important;transform:scale(1.2);}
     .container {
       padding: 40px 20px;
       width: 100%;
@@ -126,7 +138,7 @@
       font-family: 'Handlee', cursive;
       background-color: rgba(0, 0, 0, 0.2);
       padding: 12px 20px;
-      text-align: center;
+      text-align: right;
       color: white;
       width: 100%;
     }
@@ -142,7 +154,9 @@
         top: 10px;
         font-size: 1.2em;
       }
-
+    nav{position:static;text-align:center;margin-bottom:15px;}
+nav ul{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px 15px;}
+nav ul li{display:inline-block;margin-right:0;}
       .social-links img {
         width: 32px;
         height: 32px;
@@ -154,7 +168,21 @@
 
   <!-- Top Links -->
   <a href="index.html" class="back-home-left">Shovon Munshi</a>
-  <a href="index.html" class="back-home-right"><i class="fas fa-home"></i></a>
+  <!-- Navigation -->
+  <nav>
+<ul>
+<li><a href="aboutme.html">About Me</a></li>
+<li><a href="research.html">Research</a></li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle">Miscellaneous</a>
+<ul class="dropdown-menu">
+<li><a href="resource.html">Academic Resources</a></li>
+</ul>
+</li>
+<li><a href="contactme.html">Contact</a></li>
+<li><a href="index.html" class="home-icon" aria-label="Home" title="Home"><i class="fas fa-home"></i></a></li>
+</ul>
+</nav>
 
   <div class="container">
     <section class="resources">
@@ -163,17 +191,17 @@
   </div>
 
   <footer class="footer">
-    <p>© 2025 Shovon Munshi. All rights reserved.</p>
+    <p>© 2025 Shovon Munshi. All rights reserved.Update: December, 2025.</p>
   </footer>
 
   <script>
     const htmlContent = `
       <h2>About Me</h2>
-      <p>I, <strong>Shovon Munshi</strong>, am a recent B.Sc. graduate from Bangladesh University of Engineering and Technology. </p>
-      <p>I am <strong>interested in research</strong>, with a particular focus on <i>data-driven research in engineering system optimization, data analysis, and predictive analytics in both statistical and Machine Learning approach.</i></p>
-      <p>My undergraduate thesis research, supervised by <i>Prof. Dr. Zobair ibn Awal</i>, on inland waterway accidents, employed <i>SARIMA, SARIMAX, and HWES models using MATLAB & Python to uncover accident trends and proposed data-driven safety policies</i>, showcasing my passion for blending data analysis with engineering impact.  I also led the design of a 1000 DWT inland cargo ship, ensuring compliance with engineering standards while optimizing its performance for Bangladesh’s river routes using AutoCAD, Rhinoceros 3D, Excel, and Maxsurf under the guidance of <i>Prof. Dr. Md. Shahidul Islam</i>.</p>
+      <p>I, <strong>Shovon Munshi</strong>, am a recent B.Sc. graduate from Bangladesh University of Engineering and Technology (BUET). </p>
+      <p>I am <strong>interested in research</strong>, with a particular focus on <i>transportation safety, LLM application in travel behavior, human factors (in driving) and urban mobility.</i></p>
+      <p>My undergraduate thesis research on inland waterway accidents, supervised by <a href="https://zobair.buet.ac.bd/">Prof. Dr. Zobair Ibn Awal</a>, explored the potential of advanced time-series models in a data-scarce environment to uncover transportation accident trends and proposed data-driven safety policies, showcasing my passion for blending data analysis with engineering impact. I also led the design of a 1000 DWT inland cargo ship, ensuring compliance with engineering standards while optimizing its performance for Bangladesh’s river routes using AutoCAD, Rhinoceros 3D, Excel, and Maxsurf under the guidance of <a href=https://name.buet.ac.bd/faculty/dr-md-shahidul-islam >Prof. Dr. Md. Shahidul Islam</a>.</p>
       
-      <p>As president of the BUET Origami Club, I organized multiple events, grew membership by 18% in six months, and <i>facilitated collaboration with the Japan Embassy (Bangladesh)</i>, honing my leadership skills through collaboration and creativity. I have also mentored over 10 students preparing for BUET and DU entrance exams, with 9 out of 13 succeeding.</p>
+      <p>As president of the BUET Origami Club, I organized multiple events, grew membership by 18% in six months, and <i>facilitated collaboration with the Japan Embassy (Bangladesh)</i>, honing my leadership skills through collaboration and creativity. I have also mentored over 10 students preparing for BUET and Dhaka University(DU) entrance exams, with 9 out of 13 succeeding.</p>
       <p><strong>I’m excited to connect for opportunities in research, engineering, or collaboration. Reach out via 
         <a href="mailto:munshishovon486@gmail.com">email</a>, 
         <a href="https://www.linkedin.com/in/shovon-munshi-5b1819233/" target="_blank">LinkedIn</a>, or 
